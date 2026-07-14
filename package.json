@@ -22,17 +22,17 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
+    "build": "tsdown",
+    "dev": "tsdown --watch",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build",
     "test": "node --import tsx --test src/*.test.ts"
   },
   "devDependencies": {
     "@types/node": "^25.9.2",
-    "tsup": "^8.0.0",
+    "tsdown": "^0.22.7",
     "tsx": "^4.0.0",
-    "typescript": "^6.0.2"
+    "typescript": "^7.0.2"
   },
   "keywords": [
     "webhook",
