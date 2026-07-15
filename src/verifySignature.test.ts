@@ -1,8 +1,8 @@
 import { createHmac } from "node:crypto";
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
-import { verifySignature } from "./verifySignature.js";
-import { signBody } from "./sign.js";
+import { verifySignature } from "../dist/index.js";
+import { signBody } from "../dist/index.js";
 
 const SECRET = "whsec_test_round_trip";
 

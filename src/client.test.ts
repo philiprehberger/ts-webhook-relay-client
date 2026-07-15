@@ -1,6 +1,6 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
-import { WebhookRelayClient, WebhookRelayError } from "./client.js";
+import { WebhookRelayClient, WebhookRelayError } from "../dist/index.js";
 
 type RecordedCall = {
   url: string;
